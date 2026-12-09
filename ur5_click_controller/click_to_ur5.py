@@ -43,7 +43,7 @@ class ClickToUR5(Node):
         self.joint_pub = self.create_publisher(JointState, '/joint_states', 10)
         self.timer = self.create_timer(0.05, self.update_joints)
         self.get_logger().info(
-            'Node gotowy: klikaj w "control_ur" (lewo/prawo/srodek oraz gora/dol) lub w RViz2.'
+            'Node gotowy'
         )
 
     def publish_trajectory(self, info: str):
